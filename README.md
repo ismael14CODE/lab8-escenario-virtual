@@ -111,8 +111,17 @@ Para que el docente vea tu avance paso a paso, haz un commit por cada paso, por 
 
 ### Paso 8. Evidencias
 
-Guarda 3 o 4 capturas en `docs/capturas/` (vista general de día, de noche, tarjeta de un punto y el mensaje final)
-y súbelas con un commit.
+Capturas tomadas en Unity 6.5 (6000.5.0f1) con la plantilla Universal 3D:
+
+| Vista general de día | Punto registrado con E |
+|---|---|
+| ![Vista general](docs/capturas/01_vista_general_dia.jpg) | ![Punto registrado](docs/capturas/02_punto_registrado.jpg) |
+
+| Tarjeta de información de noche | Faroles encendidos de noche |
+|---|---|
+| ![Tarjeta de noche](docs/capturas/03_tarjeta_de_noche.jpg) | ![Noche](docs/capturas/04_noche_faroles.jpg) |
+
+Puedes agregar más capturas tuyas en `docs/capturas/` (por ejemplo el mensaje final "¡RECORRIDO COMPLETADO!").
 
 ---
 
@@ -145,6 +154,7 @@ y súbelas con un commit.
 | Un cilindro aplanado (la plaza, la colina) tiene un colisionador en forma de esfera gigante | Se quitó ese colisionador y se usa `MeshCollider` donde hace falta caminar encima |
 | El jugador podía caerse fuera del mapa | Muro perimetral y retorno automático al inicio si cae |
 | La interfaz dependía de paquetes extra (TextMeshPro) | Se dibuja con `OnGUI`, que viene incluido en Unity |
+| La interfaz se veía enorme en la vista Game pequeña del Editor | La escala del HUD se ajusta al alto de la pantalla (entre 0.45x y 2x) |
 
 ---
 
@@ -174,6 +184,7 @@ docs/capturas/                  Evidencias
   Verifica que la carpeta sea exactamente `Assets/Lab8/Editor`.
 * **Todo se ve rosado:** vuelve a usar **Lab 8 → Crear escenario virtual** (detecta tu render pipeline).
 * **No puedo mover la cámara:** haz clic dentro de la vista Game.
+* **Error rojo de "Burst compilation" al abrir:** es un aviso del propio Unity (también sale en un proyecto vacío) y no afecta al escenario. Se puede ignorar.
 * **Error sobre "Input System":** en **Edit → Project Settings → Player → Active Input Handling** elige **Both** y reinicia Unity.
 
 ## Autor

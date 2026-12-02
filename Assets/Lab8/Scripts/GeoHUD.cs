@@ -110,7 +110,7 @@ namespace Lab8
 
         void BuildStyles()
         {
-            scale = Mathf.Max(0.75f, Screen.height / 1080f);
+            scale = Mathf.Clamp(Screen.height / 1080f, 0.45f, 2f); // se adapta al tamaño de la vista Game
             if (label != null && Mathf.Approximately(label.fontSize, Mathf.RoundToInt(20 * scale))) return;
             label = new GUIStyle(GUI.skin.label) { fontSize = Mathf.RoundToInt(20 * scale), richText = true, wordWrap = true };
             label.normal.textColor = Color.white;
